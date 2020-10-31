@@ -1,1 +1,3 @@
-Welcome to the ngx-extended-pdf-viewer wiki!
+I'm collecting all useful info about the pdfviewer at [the interactive showcase https://pdfviewer.net](https://pdfviewer.net). The showcase is both the live demo and the documentation. As a side effect, it's also the page used for testing new features.
+
+But you know how it is: there's no such thing as a complete documentation. If you find an error, or if you want to contribute your insight, I'd like to invite you to contribute your bug request or your pull request!
